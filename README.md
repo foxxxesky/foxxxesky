@@ -13,7 +13,7 @@
 
 <br/>
 
-I build and maintain **infrastructure, backend services, and AI-assisted workflows**. Based in Jakarta, currently with **Infracom Technology**.
+I build and maintain **backend services, internal platforms, and AI-assisted workflows**. Based in Jakarta, currently with **Infracom Technology**.
 
 ## Experience
 
@@ -21,13 +21,13 @@ I build and maintain **infrastructure, backend services, and AI-assisted workflo
 
 - Design and deliver internal platforms and backend services with a focus on reliability and automation.
 - Ship full-stack platforms end-to-end: product UI, APIs, data models, background jobs, and deployment.
-- Integrate AI into internal workflows, including local LLM inference and MCP-based tooling.
+- Integrate AI into internal workflows and tooling.
 
 ## Selected platforms
 
 | Platform | Scope | Stack |
 |---|---|---|
-| **Foxxxesky Apps** | Portfolio, CMS, REST API, and AI assistant | Astro, React, Hono, PostgreSQL, vLLM |
+| **Foxxxesky Apps** | Portfolio, CMS, REST API, and AI assistant | Astro, React, Hono, PostgreSQL |
 | **PantryPlan** | Meal planning, recipe catalog, admin, and mobile app | React, Expo, Supabase, Edge Functions |
 | **Philopor Education** | School operations, payroll, finance, and parent/teacher portals | React, Hono, Drizzle, PostgreSQL |
 | **Kost Management** | Multi-tenant property management, billing, and reporting | Go, React, PostgreSQL |
@@ -43,10 +43,6 @@ I build and maintain **infrastructure, backend services, and AI-assisted workflo
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-0F172A?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Cloudflare-0F172A?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />

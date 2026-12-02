@@ -15,11 +15,37 @@
 
 I build and maintain **infrastructure, backend services, and AI-assisted workflows**. Based in Jakarta, currently with **Infracom Technology**.
 
-## Focus
+## Experience
 
-- Self-hosted infrastructure: Proxmox, MicroK8s, Linux, Cloudflare Tunnel
-- Backend services and internal tooling
-- Local LLM and MCP integrations
+**Software & Solutions Architect** · Infracom Technology · Jakarta
+
+- Design and operate a self-hosted ICT lab for development, delivery, observability, and AI workloads.
+- Ship full-stack platforms end-to-end: product UI, APIs, data models, background jobs, and deployment.
+- Integrate AI into internal workflows, including local LLM inference and MCP-based tooling.
+
+## Selected platforms
+
+| Platform | Scope | Stack |
+|---|---|---|
+| **Foxxxesky Apps** | Portfolio, CMS, REST API, and AI assistant | Astro, React, Hono, PostgreSQL, vLLM |
+| **PantryPlan** | Meal planning, recipe catalog, admin, and mobile app | React, Expo, Supabase, Edge Functions |
+| **Philopor Education** | School operations, payroll, finance, and parent/teacher portals | React, Hono, Drizzle, PostgreSQL |
+| **Kost Management** | Multi-tenant property management, billing, and reporting | Go, React, PostgreSQL |
+| **HR Recruitment** | Recruitment workflow with LLM-assisted screening | React, Hono, Prisma, PostgreSQL, MinIO |
+| **Invitations** | Digital invitation platform with admin and public pages | Astro, React, API |
+| **Enterprise PMO** | PMO dashboard with OpenProject integration and background sync | React, OpenProject API, PostgreSQL |
+
+## Lab & infrastructure
+
+- Proxmox VE and Linux VMs; MicroK8s for containerized workloads and CI/CD rollouts
+- Cloudflare Tunnel and Access for public ingress; Traefik for cluster routing
+- HashiCorp Vault + Vault Secrets Operator for application secrets
+- PostgreSQL, RustFS, Prometheus/Grafana, and OpenProject for internal services
+- AI PC and NVIDIA DGX Spark for local vLLM inference and MCP integrations
+
+## Certifications
+
+- n8n Automation — N8N102 and N8N103
 
 ## Stack
 
@@ -34,7 +60,7 @@ I build and maintain **infrastructure, backend services, and AI-assisted workflo
   <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## Selected work
+## Selected public work
 
 <table>
   <tr>

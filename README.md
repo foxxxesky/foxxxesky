@@ -6,6 +6,9 @@
   <a href="https://github.com/foxxxesky">
     <img src="https://img.shields.io/badge/GitHub-foxxxesky-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/syariif-abd/">
+    <img src="https://img.shields.io/badge/LinkedIn-Syariif%20Abd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/foxxxesky?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-5-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
@@ -36,9 +39,6 @@ I build and maintain **backend services, internal platforms, and AI-assisted wor
 | **Enterprise PMO** | PMO dashboard with OpenProject integration and background sync | React, OpenProject API, PostgreSQL |
 
 
-## Certifications
-
-- n8n Automation — N8N102 and N8N103
 
 ## Stack
 
@@ -80,5 +80,5 @@ I build and maintain **backend services, internal platforms, and AI-assisted wor
 </p>
 
 <div align="center">
-  <sub>Jakarta, Indonesia · <a href="https://github.com/foxxxesky">github.com/foxxxesky</a></sub>
+  <sub>Jakarta, Indonesia · <a href="https://github.com/foxxxesky">GitHub</a> · <a href="https://www.linkedin.com/in/syariif-abd/">LinkedIn</a></sub>
 </div>

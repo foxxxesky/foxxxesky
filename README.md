@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/foxxxesky/foxxxesky/main/assets/banner.svg" alt="Syariif Abd - Infrastructure, Backend, AI Tooling" width="100%" />
+  <img src="https://raw.githubusercontent.com/foxxxesky/foxxxesky/main/assets/banner.svg" alt="Syariif Abd - Software and Solutions Architect" width="100%" />
 </div>
 
 <div align="center">
@@ -19,7 +19,7 @@ I build and maintain **infrastructure, backend services, and AI-assisted workflo
 
 **Software & Solutions Architect** · Infracom Technology · Jakarta
 
-- Design and operate a self-hosted ICT lab for development, delivery, observability, and AI workloads.
+- Design and deliver internal platforms and backend services with a focus on reliability and automation.
 - Ship full-stack platforms end-to-end: product UI, APIs, data models, background jobs, and deployment.
 - Integrate AI into internal workflows, including local LLM inference and MCP-based tooling.
 
@@ -35,13 +35,6 @@ I build and maintain **infrastructure, backend services, and AI-assisted workflo
 | **Invitations** | Digital invitation platform with admin and public pages | Astro, React, API |
 | **Enterprise PMO** | PMO dashboard with OpenProject integration and background sync | React, OpenProject API, PostgreSQL |
 
-## Lab & infrastructure
-
-- Proxmox VE and Linux VMs; MicroK8s for containerized workloads and CI/CD rollouts
-- Cloudflare Tunnel and Access for public ingress; Traefik for cluster routing
-- HashiCorp Vault + Vault Secrets Operator for application secrets
-- PostgreSQL, RustFS, Prometheus/Grafana, and OpenProject for internal services
-- AI PC and NVIDIA DGX Spark for local vLLM inference and MCP integrations
 
 ## Certifications
 

@@ -16,29 +16,7 @@
 
 <br/>
 
-I build and maintain **backend services, internal platforms, and AI-assisted workflows**. Based in Jakarta, currently with **Infracom Technology**.
-
-## Experience
-
-**Software & Solutions Architect** · Infracom Technology · Jakarta
-
-- Design and deliver internal platforms and backend services with a focus on reliability and automation.
-- Ship full-stack platforms end-to-end: product UI, APIs, data models, background jobs, and deployment.
-- Integrate AI into internal workflows and tooling.
-
-## Selected platforms
-
-| Platform | Scope | Stack |
-|---|---|---|
-| **Foxxxesky Apps** | Portfolio, CMS, REST API, and AI assistant | Astro, React, Hono, PostgreSQL |
-| **PantryPlan** | Meal planning, recipe catalog, admin, and mobile app | React, Expo, Supabase, Edge Functions |
-| **Philopor Education** | School operations, payroll, finance, and parent/teacher portals | React, Hono, Drizzle, PostgreSQL |
-| **Kost Management** | Multi-tenant property management, billing, and reporting | Go, React, PostgreSQL |
-| **HR Recruitment** | Recruitment workflow with LLM-assisted screening | React, Hono, Prisma, PostgreSQL, MinIO |
-| **Invitations** | Digital invitation platform with admin and public pages | Astro, React, API |
-| **Enterprise PMO** | PMO dashboard with OpenProject integration and background sync | React, OpenProject API, PostgreSQL |
-
-
+I build and maintain **backend services, internal platforms, and AI-assisted workflows**.
 
 ## Stack
 

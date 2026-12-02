@@ -27,25 +27,6 @@ I build and maintain **backend services, internal platforms, and AI-assisted wor
   <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## Selected public work
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/foxxxesky/cloud-mail">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=foxxxesky&repo=cloud-mail&theme=transparent&hide_border=true&title_color=60A5FA&icon_color=60A5FA&text_color=94A3B8" alt="cloud-mail" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/foxxxesky/Visipay-Backend">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=foxxxesky&repo=Visipay-Backend&theme=transparent&hide_border=true&title_color=60A5FA&icon_color=60A5FA&text_color=94A3B8" alt="Visipay-Backend" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<sub>More on GitHub: <a href="https://github.com/foxxxesky/HillChipper">HillChipper</a> · <a href="https://github.com/foxxxesky?tab=repositories">all repositories</a></sub>
-
 ## GitHub
 
 <p align="center">
